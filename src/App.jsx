@@ -19,11 +19,10 @@ function App() {
     <Navbar/>
     <Hero/>
     <About/>
-<Project/>
-    <AIAutomation/>
-    
+    <Project/>
     <BackendProject/>
-<Skill/>
+    <AIAutomation/>
+    <Skill/>
     <Contact/>
     <Footer/>
     </>)
