@@ -1,5 +1,8 @@
 
 
+
+
+
 import React from 'react';
 import { useOnScreen } from '../hook/useOnScreen';
 import { ExternalLink, Github } from 'lucide-react';
@@ -59,6 +62,33 @@ const projectsData = [
       'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf43HHkxMifdLowHlt8lH1uZoITAGDgEBBHw&s',
     imageAlt: 'Screenshot of the Food App',
   },
+{
+    id: 4,
+    title: 'clinic-booking',
+    description:
+      'Next.js, TypeScript, MongoDB, and LangChain clinic triage chatbot and appointment booking portal with patient and admin workflows.',
+    tech: [
+      'Next.js',
+      'TypeScript',
+      'mongodb',
+      'LangChain',
+      'OpenAI',
+      'node.js',
+      'Tailwind CSS',
+    ],
+    liveLink: 'https://clinic-booking-sepia-three.vercel.app/',
+    githubLink: 'https://github.com/khan1041/clinic-booking',
+    imageUrl:
+      'https://res.cloudinary.com/dgzbxc1df/image/upload/v1796558262/az_rboqor.jpg',
+    imageAlt: 'Screenshot of the clinic-booking app',
+  },
+
+
+
+
+
+
+
 ];
 
 const Project = () => {
