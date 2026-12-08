@@ -16,6 +16,7 @@ function App() {
 
   return (
     <>
+
     <Navbar/>
     <Hero/>
     <About/>
@@ -25,6 +26,7 @@ function App() {
     <Skill/>
     <Contact/>
     <Footer/>
+    
     </>)
 }
 
